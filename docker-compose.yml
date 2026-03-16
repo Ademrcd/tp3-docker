@@ -1,0 +1,34 @@
+version: "3.9"
+
+services:
+  app:
+    image: ${DOCKER_IMAGE:-tp3-docker-webapp:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      - db
+    environment:
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: tpuser
+      DB_PASSWORD: tppassword
+      DB_NAME: tp3db
+    ports:
+      - "3000:3000"
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: tpuser
+      POSTGRES_PASSWORD: tppassword
+      POSTGRES_DB: tp3db
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  db_data:
+
