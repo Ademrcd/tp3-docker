@@ -1,8 +1,8 @@
 ### TP3 – Application web Docker + PostgreSQL
 
 **Auteurs**  
-- Nom : _à compléter_  
-- Groupe : _à compléter_
+- Nom : RACHIDI Adem / DE L'EPINE Nolan  
+- Groupe : TP1H
 
 ### But de l’application
 
@@ -25,7 +25,7 @@ Elle est développée en **Node.js / Express** avec une base **PostgreSQL**.
 
 ### Image Docker
 
-- **Nom suggéré sur Docker Hub** : `votre-login-docker/tp3-docker-webapp:1.0.0`
+- **Nom suggéré sur Docker Hub** : `ademrcd-docker/tp3-docker-webapp:1.0.0`
 - **Port exposé dans le conteneur** : `3000`
 
 #### Construction locale de l’image
@@ -104,17 +104,17 @@ docker login
 2. Taguer l’image locale avec votre login Docker Hub :
 
 ```bash
-docker tag tp3-docker-webapp:1.0.0 votre-login-docker/tp3-docker-webapp:1.0.0
+docker tag tp3-docker-webapp:1.0.0 ademrcd-docker/tp3-docker-webapp:1.0.0
 ```
 
 3. Pousser l’image :
 
 ```bash
-docker push votre-login-docker/tp3-docker-webapp:1.0.0
+docker push ademrcd-docker/tp3-docker-webapp:1.0.0
 ```
 
 Indiquer dans le mail au professeur **l’URL de l’image Docker Hub**, par exemple :  
-`https://hub.docker.com/r/votre-login-docker/tp3-docker-webapp`.
+`https://hub.docker.com/r/ademrcd-docker/tp3-docker-webapp`.
 
 ### Mise en ligne du projet sur GitHub ou GitLab
 
@@ -129,17 +129,7 @@ git commit -m "TP3 Docker – application web"
 Créer ensuite un dépôt vide sur **GitHub** ou **GitLab**, puis lier le dépôt local :
 
 ```bash
-git remote add origin https://gitlab.com/votre-login/tp3-docker-webapp.git
+git remote add origin https://gitlab.com/ademrcd/tp3-docker-webapp.git
 git push -u origin main
 ```
-
-(Adapter l’URL selon GitHub ou GitLab.)
-
-### Informations à fournir au professeur
-
-- Lien du dépôt GitHub ou GitLab (en public ou avec accès donné à :
-  - GitLab : `@Torvald`
-  - GitHub : `@Torvaldi`)
-- Lien Docker Hub de l’image
-- Mail envoyé à `ql2697@gmail.com` indiquant que le projet est prêt
 
